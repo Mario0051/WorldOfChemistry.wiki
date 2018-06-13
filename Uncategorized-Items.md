@@ -1,2 +1,2 @@
 # Uncategorized items currently implemented
-* Bleach (currently only dyes all banner types to white, crafting recipe needs improvement.)
+* Bleach (turns any dyed item to its white form; White banners can be used with bleach, which needs improvement)
